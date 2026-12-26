@@ -1,4 +1,4 @@
-# microsoft-azure-lab
+# Microsoft Azure Lab Introduction
 This is my Microsoft Azure Lab, in this lab I will be demonstrating 
 <ul>
   <li>Creating a resourse group</li>
