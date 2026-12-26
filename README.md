@@ -21,7 +21,7 @@ Working through Microsoft's official AZ-900 practical labs, organised into the f
 | 💰 **04** | [Estimate Workload Costs by Using the Pricing Calculator](04-estimate-workload-costs-by-using-the-pricing-calculator/) |
 | 🔐 **05** | [Configure Resource Locks](05-configure-resource-locks/)                                                               |
 
-📂 Chapter Overview
+<h2>📂 Chapter Overview</h2>
 
 <details> <summary><b>☁️ Lab 01 – Creating a Resource Group</b></summary>
 
