@@ -7,54 +7,56 @@ I will document each exercise, including configurations performed, screenshots o
 
 The aim is to strengthen my practical understanding of Azure cloud services and complement my AZ-900 certification studies with hands-on experience.
 
+---
+
 ## 📚 Practical Lab Exercises
 
 Working through Microsoft's official AZ-900 practical labs, organised into the following chapters.
 
-| Chapter | Topic | Labs |
-|:---:|---|:---:|
-| ☁️ **01** | Azure Resource Management | Lab 01 |
-| 💻 **02** | Azure Compute | Lab 02 |
-| 💾 **03** | Azure Storage | Lab 03 |
-| 💰 **04** | Azure Cost Management | Lab 04 |
-| 🔐 **05** | Azure Governance | Lab 05 |
+|    Lab    | Practical Exercise                                                                                                     |
+| :-------: | ---------------------------------------------------------------------------------------------------------------------- |
+| ☁️ **01** | [Creating a Resource Group](01-creating-resource-group/)                                                               |
+| 💻 **02** | [Create a Virtual Machine and Configure It as a Web Host](02-create-a-virtual-machine-and-configure-as-a-webhost/)     |
+| 💾 **03** | [Create a Blob Storage](03-create-a-blob-storage/)                                                                     |
+| 💰 **04** | [Estimate Workload Costs by Using the Pricing Calculator](04-estimate-workload-costs-by-using-the-pricing-calculator/) |
+| 🔐 **05** | [Configure Resource Locks](05-configure-resource-locks/)                                                               |
 
-### 📂 Chapter Overview
+📂 Chapter Overview
 
-<details>
-<summary><b>☁️ Chapter 01 – Azure Resource Management</b></summary>
+<details> <summary><b>☁️ Lab 01 – Creating a Resource Group</b></summary>
 
-- Lab 01 – Create an Azure Resource
-
-</details>
-
-<details>
-<summary><b>💻 Chapter 02 – Azure Compute</b></summary>
-
-- Lab 02 – Create a Virtual Machine and Configure It as a Web Server
+Hands-on practice creating and managing an Azure resource group.
 
 </details>
 
 <details>
-<summary><b>💾 Chapter 03 – Azure Storage</b></summary>
+<summary><b>💻 Lab 02 – Create a Virtual Machine and Configure It as a Web Host</b></summary>
 
-- Lab 03 – Create an Azure Storage Blob
-
-</details>
-
-<details>
-<summary><b>💰 Chapter 04 – Azure Cost Management</b></summary>
-
-- Lab 04 – Estimate Workload Costs Using the Azure Pricing Calculator
+Hands-on practice deploying an Azure virtual machine and configuring it to host a website.
 
 </details>
 
 <details>
-<summary><b>🔐 Chapter 05 – Azure Governance</b></summary>
+<summary><b>💾 Lab 03 – Create a Blob Storage</b></summary>
 
-- Lab 05 – Configure Resource Locks
+Hands-on practice creating Azure Blob Storage to store unstructured data.
 
 </details>
+
+<details>
+<summary><b>💰 Lab 04 – Estimate Workload Costs by Using the Pricing Calculator</b></summary>
+
+Hands-on practice estimating Azure workload costs using the Azure Pricing Calculator.
+
+</details>
+
+<details>
+<summary><b>🔐 Lab 05 – Configure Resource Locks</b></summary>
+
+Hands-on practice applying resource locks to help protect Azure resources from accidental deletion or modification.
+
+</details>
+
 
 <h2>🛠️ Technologies & Tools</h2>
 <ul>
