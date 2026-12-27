@@ -1,3 +1,19 @@
+<p align="center">
+  <a href="../">
+    🏠 Main Repository
+  </a>
+  &nbsp; | &nbsp;
+  <a href="../03-create-a-blob-storage/">
+    ⬅️ Previous Chapter
+  </a>
+  &nbsp; | &nbsp;
+  <a href="../05-configure-resource-locks/">
+    Next Chapter ➡️
+  </a>
+</p>
+
+<hr>
+
 <h1 align="center">Estimating Workload Costs Using the Azure Pricing Calculator</h1>
 
 <h2>📌 Lab Overview</h2>
