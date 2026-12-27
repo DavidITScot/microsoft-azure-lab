@@ -1,27 +1,137 @@
-<h1>Configuring Resource Locks</h1>
-<h2>Lab Overview</h2>
-<h2>Lab Objectives</h2>
+<h1 align="center">Configuring Azure Resource Locks</h1>
 
-<h2>Task 1: Creating a resource group</h2>
-Firstly, I will create a resource group using the group name as <code>IntroAzureRG</code> and select the <code>Central US</code> region.
+<h2>📌 Lab Overview</h2>
 
-<h2>Task 2: Creating a resource</h2>
-I will then create a storage account with the name <code>resourcelock555</code> with basic information and wait for deployment to be completed
+<p>
+This lab explores Azure Resource Locks and their role in protecting cloud resources from accidental deletion or modification. It demonstrates how management locks can be applied to Azure resources, the differences between Read-only and Delete locks, and how these restrictions affect resource management operations.
+</p>
 
-<h2>Task 3: Apply a read-only resource lock</h2>
-On the resource on the side bar, I type in the search bar <code>Locks</code> and once on that page, I click <code>Add</code> and type out an appropriate Lock name <code>readonlylock</code>
+<h2>🎯 Lab Objectives</h2>
 
-<h2>Task 4: Add a container to the storage account</h2>
-I will go back into the storage account and make sure to add a container from the sidebar to add my blobs 
-However, this action cannot be preformed as the resource account is locked and will return an error
+<ul>
+  <li>Understand the purpose of Azure Resource Locks.</li>
+  <li>Create and configure Azure resources within a resource group.</li>
+  <li>Apply Read-only and Delete locks to Azure resources.</li>
+  <li>Understand how resource locks restrict management operations.</li>
+  <li>Modify and remove resource locks when required.</li>
+  <li>Understand how resource locks help prevent accidental changes and deletion.</li>
+</ul>
 
-<h2>Task 5: Modify the resource lock and create a storage container</h2>
-To overcome this, I went back into the <code>Locks</code> section and clicked on the lock I created and changed the lock type to delete.
-I went back into the container section and attempted to create a container again and this time I was able to create the container.
+<hr>
 
-<h2>Task 6: Deleting the storage account</h2>
-I know want to delete the storage account to save on monthly costs, I will go to the overview section from the sidebar and click delete, however this cannot be deleted due to a delete lock 
+<h2>🛠️ Task 1: Creating a Resource Group</h2>
 
-<h2>Task 7: Remove the delete lock and delete the storage account</h2>
-I went back onto the locks associated with the storage account and saw the lock previsouly created, I clicked delete to remove the lock 
-I went to the overview for this storage acount and attempted another delete and sucessfully deleted the storage account
+<p>
+Created a new resource group through the Azure portal, using the name <code>IntroAzureRG</code> and selecting <code>Central US</code> as the deployment region.
+</p>
+
+<p> The resource group would provide a container for organising and managing the Azure resources used throughout this lab. </p>
+
+<p align="center">   <img src="images/5-1-resource-group.png" width="800" alt="Creating an Azure Resource Group"> </p>
+
+<hr>
+
+<h2>💾 Task 2: Creating a Storage Account</h2>
+
+<p>
+Within the newly created resource group, I configured and deployed an Azure Storage Account named <code>resourcelock555</code>.
+</p>
+
+<p>
+After entering the required configuration details, I reviewed the settings and initiated the deployment. Once completed, I verified that the storage account had been successfully provisioned.
+</p>
+
+<p align="center">
+  <img src="images/5-2-resource.png" width="800" alt="Creating an Azure Storage Account">
+</p>
+
+<hr>
+
+<h2>🔒 Task 3: Applying a Read-only Resource Lock</h2>
+
+<p>
+Navigated to the storage account and selected <strong>Locks</strong> from the resource management options in the sidebar.
+</p>
+
+<p>
+Selected <strong>+ Add</strong> to create a new resource lock, configured its name as <code>readonlylock</code> and selected the <code>Read-only</code> lock type.
+</p>
+
+<p> This lock restricts modification and deletion operations on the protected resource, helping prevent accidental changes to its configuration. </p>
+
+<p align="center">   <img src="images/5-3-read-only-lock.png" width="800" alt="Applying a Read-only Resource Lock"> </p>
+
+<hr>
+
+<h2>🚫 Task 4: Attempting to Create a Storage Container</h2>
+
+<p>
+Returned to the storage account and navigated to the <strong>Containers</strong> section to create a new blob container.
+</p>
+
+<p>
+However, the operation was unsuccessful because the Read-only lock prevented the creation of the container. This demonstrated how resource locks can restrict management operations, even when the user has the necessary permissions.
+</p>
+
+<p align="center">
+  <img src="images/5-4-container-locked.png" width="800" alt="Storage Container Creation Blocked by Read-only Lock">
+</p>
+
+<hr>
+
+<h2>🔄 Task 5: Modifying the Resource Lock</h2>
+
+<p>
+Returned to the <strong>Locks</strong> section and modified the existing resource lock, changing its type from <code>Read-only</code> to <code>Delete</code>.
+</p>
+
+<p> A Delete lock prevents the resource from being deleted while still allowing permitted modifications. This means normal management operations, such as creating a storage container, can proceed. </p>
+
+<p> After changing the lock type, I returned to the Containers section and successfully created a new storage container. </p>
+
+<p align="center">   <img src="images/5-5-lock-deleted.png" width="800" alt="Modifying the Resource Lock"> </p>
+
+<p align="center">
+  <img src="images/5-6-container-created.png" width="800" alt="Successfully Creating a Storage Container">
+</p>
+
+<hr>
+
+<h2>🗑️ Task 6: Attempting to Delete the Storage Account</h2>
+
+<p> Navigated to the storage account Overview page and attempted to delete the resource. </p>
+
+<p>
+The deletion was unsuccessful because the Delete lock was still applied. This demonstrated how Azure Resource Locks can protect important resources from accidental deletion, even when a user has the required permissions to manage them.
+</p>
+
+<hr>
+
+<h2>🔓 Task 7: Removing the Delete Lock and Deleting the Storage Account</h2>
+
+<p>
+Returned to the <strong>Locks</strong> section of the storage account and located the previously configured Delete lock.
+</p>
+
+<p> Removed the lock to allow the storage account to be deleted. I then returned to the Overview page and repeated the deletion process, which completed successfully. </p>
+
+<p> Finally, I verified the removal of the resources used throughout the lab. </p>
+
+<p align="center">   <img src="images/5-7-delete-lock.png" width="800" alt="Removing the Delete Resource Lock"> </p>
+
+<p align="center">
+  <img src="images/5-8-rg-deleted.png" width="800" alt="Verifying Resource Deletion">
+</p>
+
+<hr>
+
+<h2>📚 Skills Demonstrated</h2>
+
+<ul>
+  <li>Azure Resource Lock configuration and management.</li>
+  <li>Understanding Read-only and Delete lock types.</li>
+  <li>Applying resource protection mechanisms.</li>
+  <li>Managing Azure Storage Accounts and resources.</li>
+  <li>Troubleshooting operations restricted by resource locks.</li>
+  <li>Understanding resource protection and accidental deletion prevention.</li>
+</ul>
