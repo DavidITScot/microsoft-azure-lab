@@ -5,11 +5,12 @@
 This lab explores the fundamentals of Azure Resource Management, focusing on creating a resource group and deploying a virtual machine within it. It demonstrates how Azure resources are organised and managed through the Azure portal.
 
 <h2>🎯 Lab Objectives</h2>
-
-Create an Azure Resource Group.
-Configure and deploy an Azure Resource
-Understand how Azure resources are organised within resource groups.
-Verify successful resource deployment.
+<ul>
+<li>Create an Azure Resource Group.</li>
+<li>Configure and deploy an Azure Resource</li>
+<li>Understand how Azure resources are organised within resource groups.</li>
+<li>Verify successful resource deployment.</li>
+</ul>
 
 <h2>🛠️ Task 1: Creating a Resource Group</h2>
 
