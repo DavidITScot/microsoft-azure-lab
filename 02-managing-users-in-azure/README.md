@@ -1,3 +1,19 @@
+<p align="center">
+  <a href="../">
+    🏠 Main Repository
+  </a>
+  &nbsp; | &nbsp;
+  <a href="../01-creating-resource-group/">
+    ⬅️ Previous Chapter
+  </a>
+  &nbsp; | &nbsp;
+  <a href="../03-create-a-blob-storage/">
+    Next Chapter ➡️
+  </a>
+</p>
+
+<hr>
+
 <h1 align="center">Managing Users and Configuring Role-Based Access Control in Azure</h1>
 
 <h2>📌 Lab Overview</h2>
