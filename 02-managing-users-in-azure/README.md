@@ -14,7 +14,7 @@
 
 <hr>
 
-<h1 align="center">Managing Users and Configuring Role-Based Access Control in Azure</h1>
+<h1 align="center">Lab 2: Managing Users and Configuring Role-Based Access Control in Azure</h1>
 
 <h2>📌 Lab Overview</h2>
 
