@@ -10,7 +10,7 @@
 
 <hr>
 
-<h1 align="center">Configuring Azure Resource Locks</h1>
+<h1 align="center">Lab 5: Configuring Azure Resource Locks</h1>
 
 <h2>📌 Lab Overview</h2>
 
