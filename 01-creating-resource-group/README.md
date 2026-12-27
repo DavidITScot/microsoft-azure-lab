@@ -1,13 +1,53 @@
-<h1>Creating A Resource Group & Adding A Resource</h1>
+<h1 align="center">Creating a Resource Group & Adding a Resource</h1>
 
-<h2>Introduction</h2>
-This lab will explore at creating a resource group in Azure and adding a VM resource to the group. 
+<h2>📌 Lab Overview</h2>
 
-<h2>Task 1: Creating a resource group</h2>
-To create one, I typed Resource groups into the Azure portal search bar, selected it from the results and clicked + Create. I then chose my subscription, entered a name for the resource group <code>IntroAzureRG</code> and selected a region <code>Central US</code>, before clicking Review + create and then Create.
+This lab explores the fundamentals of Azure Resource Management, focusing on creating a resource group and deploying a virtual machine within it. It demonstrates how Azure resources are organised and managed through the Azure portal.
 
-<h2>Task 2: Creating a VM</h2>
-I opened my resource group and clicked + Create, then typed virtual machine into the search bar and clicked Create on the Virtual machine option. After filling in the VM details, such as its name, region, image, size and sign-in details, I clicked Review + create and then Create to deploy it.
+<h2>🎯 Lab Objectives</h2>
 
-<h2>Task 3: Verify resource is in resource group</h2>
-To confirm the virtual machine had been created in the correct place, I searched for Resource groups in the Azure portal and opened my resource group. On the Overview page, I checked that the virtual machine appeared in the list of resources, along with the related resources Azure uses with it, such as the network interface and disk
+Create an Azure Resource Group.
+Configure and deploy an Azure Resource
+Understand how Azure resources are organised within resource groups.
+Verify successful resource deployment.
+
+<h2>🛠️ Task 1: Creating a Resource Group</h2>
+
+Created a new resource group through the Azure portal by navigating to Resource Groups and selecting Create.
+Configured the following settings:
+Subscription: Selected Azure subscription.
+Resource Group Name: <code>IntroAzureRG</code>
+Region: <code>Central US</code>.
+Reviewed the configuration and completed the deployment.
+
+<p align="center">
+  <img src="images/01-create-resource-group.png" width="800" alt="Creating an Azure Resource Group">
+</p>
+
+<h2>💻 Task 2: Deploying a Virtual Machine</h2>
+
+Navigated to the newly created resource group and selected Create to begin deploying a new Azure Virtual Machine.
+Configured the virtual machine by specifying its name, region, operating system image, size and authentication credentials.
+After reviewing the configuration, the deployment was initiated through the Azure portal.
+
+<p align="center">   <img src="images/03-create-virtual-machine.png" width="800" alt="Configuring an Azure Virtual Machine"> </p>
+
+<p align="center">   <img src="images/04-deployment-complete.png" width="800" alt="Successful Virtual Machine Deployment"> </p>
+
+<h2>🔍 Task 3: Verifying Resource Deployment</h2>
+
+Once deployment was complete, navigated back to the IntroAzureRG resource group to verify that the virtual machine had been successfully provisioned.
+The Overview page confirmed that the virtual machine was listed within the resource group, alongside its associated Azure resources, including the network interface and managed disk.
+
+<p align="center">
+  <img src="images/05-verify-virtual-machine.png" width="800" alt="Verifying the Virtual Machine within the Resource Group">
+</p>
+
+<h2>📚 Skills Demonstrated</h2>
+<ul>
+<li>Azure Resource Group creation and management.</li>
+<li>Azure portal navigation and resource configuration.</li>
+<li>Virtual Machine provisioning and deployment.</li>
+<li>Resource organisation and deployment verification.</li>
+<li>Understanding Azure resource dependencies.</li>
+</ul>
