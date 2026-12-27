@@ -14,7 +14,7 @@
 
 <hr>
 
-<h1 align="center">Creating and Configuring Azure Blob Storage</h1>
+<h1 align="center">Lab 3: Creating and Configuring Azure Blob Storage</h1>
 
 <h2>📌 Lab Overview</h2>
 
