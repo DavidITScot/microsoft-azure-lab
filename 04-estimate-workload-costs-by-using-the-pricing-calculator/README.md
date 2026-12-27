@@ -14,7 +14,7 @@
 
 <hr>
 
-<h1 align="center">Estimating Workload Costs Using the Azure Pricing Calculator</h1>
+<h1 align="center">Lab 4: Estimating Workload Costs Using the Azure Pricing Calculator</h1>
 
 <h2>📌 Lab Overview</h2>
 
