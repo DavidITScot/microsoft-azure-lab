@@ -78,3 +78,23 @@ After configuring the services and reviewing the estimated costs, I explored the
   <li>Exporting and managing cloud cost estimates.</li>
   <li>Understanding the importance of cost planning and budget management in cloud environments.</li>
 </ul>
+
+<hr>
+
+<h3 align="center">📖 Chapter Navigation</h3>
+
+<p align="center">
+  <a href="../03-create-a-blob-storage/">
+    ⬅️ Previous Chapter
+  </a>
+  &nbsp; | &nbsp;
+  <a href="../05-configure-resource-locks/">
+    Next Chapter ➡️
+  </a>
+</p>
+
+<p align="center">
+  <a href="../">
+    🏠 Return to Main Repository
+  </a>
+</p>
