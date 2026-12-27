@@ -16,7 +16,7 @@ Working through Microsoft's official AZ-900 practical labs, organised into the f
 |    Lab    | Practical Exercise                                                                                                     |
 | :-------: | ---------------------------------------------------------------------------------------------------------------------- |
 | ☁️ **01** | [Creating a Resource Group](01-creating-resource-group/)                                                               |
-| 💻 **02** | [Create a Virtual Machine and Configure It as a Web Host](02-create-a-virtual-machine-and-configure-as-a-webhost/)     |
+| 💻 **02** | [Managing Users in Azure](02-managing-users-in-azure/)     |
 | 💾 **03** | [Create a Blob Storage](03-create-a-blob-storage/)                                                                     |
 | 💰 **04** | [Estimate Workload Costs by Using the Pricing Calculator](04-estimate-workload-costs-by-using-the-pricing-calculator/) |
 | 🔐 **05** | [Configure Resource Locks](05-configure-resource-locks/)                                                               |
