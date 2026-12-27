@@ -135,3 +135,19 @@ Returned to the <strong>Locks</strong> section of the storage account and locate
   <li>Troubleshooting operations restricted by resource locks.</li>
   <li>Understanding resource protection and accidental deletion prevention.</li>
 </ul>
+
+<hr>
+
+<h3 align="center">📖 Chapter Navigation</h3>
+
+<p align="center">
+  <a href="../04-estimate-workload-costs-by-using-the-pricing-calculator/">
+    ⬅️ Previous Chapter
+  </a>
+</p>
+
+<p align="center">
+  <a href="../">
+    🏠 Return to Main Repository
+  </a>
+</p>
