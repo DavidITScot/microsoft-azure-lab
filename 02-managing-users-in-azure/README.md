@@ -167,3 +167,22 @@ Using the temporary credentials, I signed in to Alex's account to verify that th
   <li>Testing user permissions and troubleshooting access restrictions.</li>
   <li>Applying the principle of least privilege.</li>
 </ul>
+<hr>
+
+<h3 align="center">📖 Chapter Navigation</h3>
+
+<p align="center">
+  <a href="../01-creating-resource-group/">
+    ⬅️ Previous Chapter
+  </a>
+  &nbsp; | &nbsp;
+  <a href="../03-create-a-blob-storage/">
+    Next Chapter ➡️
+  </a>
+</p>
+
+<p align="center">
+  <a href="../">
+    🏠 Return to Main Repository
+  </a>
+</p>
