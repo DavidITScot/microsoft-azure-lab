@@ -83,4 +83,23 @@ After uploading the image, I copied its blob URL and attempted to access it thro
   <li>Understanding public and private storage access.</li>
   <li>Troubleshooting storage access and permission issues.</li>
 </ul>
+<hr>
+
+<h3 align="center">📖 Chapter Navigation</h3>
+
+<p align="center">
+  <a href="../02-managing-users-in-azure/">
+    ⬅️ Previous Chapter
+  </a>
+  &nbsp; | &nbsp;
+  <a href="../04-estimate-workload-costs-by-using-the-pricing-calculator/">
+    Next Chapter ➡️
+  </a>
+</p>
+
+<p align="center">
+  <a href="../">
+    🏠 Return to Main Repository
+  </a>
+</p>
 
