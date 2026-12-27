@@ -1,3 +1,19 @@
+<p align="center">
+  <a href="../">
+    🏠 Main Repository
+  </a>
+  &nbsp; | &nbsp;
+  <a href="../02-managing-users-in-azure/">
+    ⬅️ Previous Chapter
+  </a>
+  &nbsp; | &nbsp;
+  <a href="../04-estimate-workload-costs-by-using-the-pricing-calculator/">
+    Next Chapter ➡️
+  </a>
+</p>
+
+<hr>
+
 <h1 align="center">Creating and Configuring Azure Blob Storage</h1>
 
 <h2>📌 Lab Overview</h2>
