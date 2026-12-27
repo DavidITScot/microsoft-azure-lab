@@ -10,7 +10,7 @@
 
 <hr>
 
-<h1 align="center">Creating a Resource Group & Adding a Resource</h1>
+<h1 align="center">Lab 1: Creating a Resource Group & Adding a Resource</h1>
 
 <h2>📌 Lab Overview</h2>
 
