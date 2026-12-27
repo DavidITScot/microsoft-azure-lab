@@ -1,3 +1,15 @@
+<p align="center">
+  <a href="../">
+    🏠 Main Repository
+  </a>
+  &nbsp; | &nbsp;
+  <a href="../02-managing-users-in-azure/">
+    Next Chapter ➡️
+  </a>
+</p>
+
+<hr>
+
 <h1 align="center">Creating a Resource Group & Adding a Resource</h1>
 
 <h2>📌 Lab Overview</h2>
