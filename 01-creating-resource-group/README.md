@@ -70,7 +70,7 @@ The Overview page confirmed that the virtual machine was listed within the resou
 
 <p align="center">
   <a href="../02-managing-users-in-azure/">
-    Next Chapter: Managing Users ➡️
+    Next Chapter ➡️
   </a>
 </p>
 
