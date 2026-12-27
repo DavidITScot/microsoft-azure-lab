@@ -1,3 +1,15 @@
+<p align="center">
+  <a href="../">
+    🏠 Main Repository
+  </a>
+  &nbsp; | &nbsp;
+  <a href="../04-estimate-workload-costs-by-using-the-pricing-calculator/">
+    ⬅️ Previous Chapter
+  </a>
+</p>
+
+<hr>
+
 <h1 align="center">Configuring Azure Resource Locks</h1>
 
 <h2>📌 Lab Overview</h2>
