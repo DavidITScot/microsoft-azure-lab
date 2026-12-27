@@ -16,7 +16,7 @@ Working through Microsoft's official AZ-900 practical labs, organised into the f
 |    Lab    | Practical Exercise                                                                                                     |
 | :-------: | ---------------------------------------------------------------------------------------------------------------------- |
 | ☁️ **01** | [Creating a Resource Group](01-creating-resource-group/)                                                               |
-| 💻 **02** | [Managing Users in Azure](02-managing-users-in-azure/)     |
+| 💻 **02** | [Managing Users and Configuring Role-Based Access Control](02-managing-users-in-azure/)     |
 | 💾 **03** | [Create a Blob Storage](03-create-a-blob-storage/)                                                                     |
 | 💰 **04** | [Estimate Workload Costs by Using the Pricing Calculator](04-estimate-workload-costs-by-using-the-pricing-calculator/) |
 | 🔐 **05** | [Configure Resource Locks](05-configure-resource-locks/)                                                               |
@@ -30,9 +30,9 @@ Hands-on practice creating and managing an Azure resource group.
 </details>
 
 <details>
-<summary><b>💻 Lab 02 – Create a Virtual Machine and Configure It as a Web Host</b></summary>
+<summary><b>👥 Lab 02 – Managing Users and Configuring Role-Based Access </b></summary>
 
-Hands-on practice deploying an Azure virtual machine and configuring it to host a website.
+Hands-on practice managing user identities through Microsoft Entra ID, creating security groups and assigning Azure RBAC permissions to control access to resources.
 
 </details>
 
@@ -62,8 +62,10 @@ Hands-on practice applying resource locks to help protect Azure resources from a
 <ul>
 <li>Microsoft Azure</li>
 <li>Azure Portal</li>
-<li>Azure Virtual Machines</li>
-<li>Azure Storage</li>
+<li>Microsoft Entra ID</li>
+<li>Azure Role-Based Access Control (RBAC)</li>
+<li>Azure Virtual Networks</li>
+<li>Azure Storage and Blob Storage</li>
 <li>Azure Pricing Calculator</li>
 <li>Azure Resource Manager</li>
 </ul>
