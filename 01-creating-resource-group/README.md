@@ -52,3 +52,18 @@ The Overview page confirmed that the virtual machine was listed within the resou
 <li>Resource organisation and deployment verification.</li>
 <li>Understanding Azure resource dependencies.</li>
 </ul>
+<hr>
+
+<h3 align="center">📖 Chapter Navigation</h3>
+
+<p align="center">
+  <a href="../02-managing-users-in-azure/">
+    Next Chapter: Managing Users ➡️
+  </a>
+</p>
+
+<p align="center">
+  <a href="../">
+    🏠 Return to Main Repository
+  </a>
+</p>
