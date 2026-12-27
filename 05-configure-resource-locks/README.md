@@ -116,7 +116,7 @@ Returned to the <strong>Locks</strong> section and modified the existing resourc
 <p>
 The deletion was unsuccessful because the Delete lock was still applied. This demonstrated how Azure Resource Locks can protect important resources from accidental deletion, even when a user has the required permissions to manage them.
 </p>
-
+<p align="center">   <img src="images/5-7-delete-lock.png" width="800" alt="Removing the Delete Resource Lock"> </p>
 <hr>
 
 <h2>🔓 Task 7: Removing the Delete Lock and Deleting the Storage Account</h2>
@@ -129,7 +129,7 @@ Returned to the <strong>Locks</strong> section of the storage account and locate
 
 <p> Finally, I verified the removal of the resources used throughout the lab. </p>
 
-<p align="center">   <img src="images/5-7-delete-lock.png" width="800" alt="Removing the Delete Resource Lock"> </p>
+
 
 <p align="center">
   <img src="images/5-8-rg-deleted.png" width="800" alt="Verifying Resource Deletion">
